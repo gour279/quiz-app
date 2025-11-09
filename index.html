@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Quiz App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Start Screen -->
+    <div id="start-screen">
+        <h1>Welcome to Smart Quiz</h1>
+        <p>Select your subject and difficulty level to start practicing!</p>
+
+        <label>Choose Category:</label>
+        <select id="category">
+      <option value="9">General Knowledge</option>
+      <option value="17">Science & Nature</option>
+      <option value="19">Mathematics</option>
+      <option value="23">History</option>
+      <option value="18">Computer / Programming</option>
+    </select>
+        <br>
+
+        <label>Choose Difficulty:</label>
+        <select id="difficulty">
+      <option value="easy">Easy</option>
+      <option value="medium">Medium</option>
+      <option value="hard">Hard</option>
+    </select>
+        <br>
+        <button id="start-btn">Start Quiz</button>
+    </div>
+
+    <!-- Quiz Container -->
+    <div class="quiz-container" style="display:none;">
+        <h1>Smart Quiz App</h1>
+        <div class="progress">
+            <div id="progress-bar"></div>
+        </div>
+        <p id="progress-text"></p>
+        <p id="timer"></p>
+
+        <div id="question-container">
+            <p id="question"></p>
+            <div id="answers"></div>
+        </div>
+
+        <button id="next-btn">Next</button>
+        <p id="score"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
